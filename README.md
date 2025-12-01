@@ -1,0 +1,2 @@
+# kaspa-registry
+
